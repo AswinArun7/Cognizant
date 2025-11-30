@@ -1,0 +1,23 @@
+button:hover {
+    background-color: #0053ba;
+    font-size: 2em;
+}
+button:active {
+    background-color: green;
+    font-size: 1.2em;
+}
+button:visited {
+    background-color: purple;
+}
+
+a:link {
+    color: blue;
+}
+a:visited {
+    color: red;
+}
+a:hover {
+    color: orange;
+}a:active {
+    color: green;
+}

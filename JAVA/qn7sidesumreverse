@@ -1,0 +1,45 @@
+public class HalfSumReverse {
+    public static void main(String[] args) {
+        int[] arr = {3, 5, 2, 8, 7, 4};   // example array
+
+        int n = arr.length;
+        int mid = n / 2;
+
+        int sumFirst = 0;
+        int sumSecond = 0;
+
+        // sum of first half
+        for (int i = 0; i < mid; i++) {
+            sumFirst += arr[i];
+        }
+
+        // sum of second half
+        for (int i = mid; i < n; i++) {
+            sumSecond += arr[i];
+        }
+
+        // if condition holds, reverse the array
+        if (sumFirst < sumSecond) {
+            reverseArray(arr);
+        }
+
+        // print resulting array
+        for (int x : arr) {
+            System.out.print(x + " ");
+        }
+    }
+
+    // function to reverse
+    public static void reverseArray(int[] arr) {
+        int left = 0, right = arr.length - 1;
+
+        while (left < right) {
+            int temp = arr[left];
+            arr[left] = arr[right];
+            arr[right] = temp;
+
+            left++;
+            right--;
+        }
+    }
+}

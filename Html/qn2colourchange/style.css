@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.wrapper {
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+#color-box {
+    width: 220px;
+    height: 220px;
+    border: 2px solid #777;
+    border-radius: 6px;
+    margin: 0 auto 25px auto;
+    background-color: #ffffff;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 26px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: #ffffff;
+    border-radius: 4px;
+    text-transform: lowercase;
+}
+
+#red-button {
+    background-color: red;
+}
+
+#green-button {
+    background-color: green;
+}
+
+#blue-button {
+    background-color: blue;
+}

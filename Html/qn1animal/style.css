@@ -1,0 +1,21 @@
+.animal-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+    
+}
+.animal-container {
+    display: flex;
+    
+    align-items: center;
+    gap: 20px;
+
+.animal{
+    text-align: center;
+}
+.green-border {
+    border-color: green;
+}

@@ -1,0 +1,8 @@
+#submit {
+    cursor: pointer;   /* pointer when hovering */
+}
+
+img {
+    max-width: 100px;
+    /* initial sizes can be anything; they will be reset by JS */
+}

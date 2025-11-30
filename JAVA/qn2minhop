@@ -1,0 +1,37 @@
+import java.util.*;
+public class Hopvalue{
+
+    private static boolean isValidHop(int[] arr,int h){
+        int i=0;
+        int n=arr.length;
+        while(i<n){
+            if(arr[i]!=0){
+                return false;
+            }
+            i+= h;
+        }
+        return true;
+    }
+
+
+    public static int minHops(int[] arr){
+        int n=arr.length;
+        for (int h=0;h<=n;h++){
+            if(isValidHop(arr,h)){
+                return h;
+            }
+        }
+        return -1;
+    }
+        
+    public static void main(string[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int[] arr=new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        System.out.println(minHops(arr));
+    }
+
+}    

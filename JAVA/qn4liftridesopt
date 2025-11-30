@@ -1,0 +1,31 @@
+import java.util.*;
+
+public class LiftMaxPeople {
+
+    public static int maxPeople(int N, int X, int[] A) {
+        Arrays.sort(A);          // Sort weights
+        int left = 0;
+        int right = N - 1;
+        int count = 0;
+
+        while (left <= right) {
+            // If smallest + largest fit together
+            if (A[left] + A[right] <= X) {
+                left++;          // take smallest
+            }
+            // Always take the largest
+            right--;
+            count++;             // One or two people boarded
+        }
+
+        return count;
+    }
+
+    public static void main(String[] args) {
+        int N = 5;
+        int X = 150;
+        int[] A = {70, 50, 80, 50, 40};
+
+        System.out.println(maxPeople(N, X, A));
+    }
+}
